@@ -309,6 +309,11 @@
       "Sha256": "6A8FDB6D6AB0479CDA7BEE6070492EAD773C8F390D4B2D5B8E55A87528A25374"
     },
     {
+      "Path": "antikristianos/build42consolefixes/PatchTileDepthMediaPath.class",
+      "Size": 1054,
+      "Sha256": "45B05AB1404EBB5FAC6D19005DA9C60BC55BD0A7CBD6535D1D71948BA3D9810D"
+    },
+    {
       "Path": "antikristianos/build42consolefixes/PatchUpdateHandEquips.class",
       "Size": 964,
       "Sha256": "7ED6A242A0660A1D17A203ACA199B034784353584AF8E30425B01FDD2BD2B724"
@@ -349,6 +354,11 @@
       "Sha256": "9D98978FCE76BEB42D0B2C72B51A0C42E35B7AB0278E3B092305B16A92DC3171"
     },
     {
+      "Path": "antikristianos/build42consolefixes/TileDepthMediaPath.class",
+      "Size": 1410,
+      "Sha256": "8A59AB97547A93207B96A59AD69282B4B5FC1819BA44BFF5C462B655DD24372F"
+    },
+    {
       "Path": "antikristianos/build42consolefixes/VehicleStartAuthorization.class",
       "Size": 3150,
       "Sha256": "0472B9AFAA774BA5B20A26FCCFC3C3B18CF3FF6E878BCA2D2B7ED599230AAEF5"
@@ -357,8 +367,8 @@
   "Dependencies": [
     {
       "Path": "projectzomboid.jar",
-      "Size": 68815659,
-      "Sha256": "3C4A7C5F149D784758C6FB5F8FA85F3A21D572E38BC081400E89035F8120D287"
+      "Size": 68768809,
+      "Sha256": "08BCBEFE2C0E1B6EF7993571593D8A8C389A0F9DB0765F9D1E3A61DF9BF49EE9"
     },
     {
       "Path": "ZombieBuddy.jar",

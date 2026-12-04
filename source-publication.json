@@ -3,16 +3,16 @@
   "Project": "Build42ConsoleFixes",
   "Repository": "antikristianos/Build42ConsoleFixes",
   "Branch": "wip",
-  "Tag": "wip-1.127",
-  "ModVersion": "1.17.1",
-  "CollectionVersion": "1.127",
+  "Tag": "wip-1.129",
+  "ModVersion": "1.17.2",
+  "CollectionVersion": "1.129",
   "WorkshopId": 3802764936,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802764936",
-  "UploadManifestSha256": "38EF6D3654F3C871AB19A4B86ED425E8682BB1974CE2A843E281FAFA8FC64D27",
+  "UploadManifestSha256": "1C4E21CE61D73CCD7065648BB2E55CB574FB44E0D8F0706C3E491F7FF9325582",
   "Artifact": {
-    "Path": "mods/Build42ConsoleFixes_WIP/42.22/media/java/Build42ConsoleFixes.jar",
-    "Size": 82304,
-    "Sha256": "FF9968684A75A7CF4D2349106AB9896481D00D19188792DFDC678F64CE5AABC1"
+    "Path": "mods/Build42ConsoleFixes_WIP/42.23/media/java/Build42ConsoleFixes.jar",
+    "Size": 84028,
+    "Sha256": "BFCEA7E0FD94AFEA6868D88A3724DC3E038776CA4B5B51E2E028C918ACE47AFF"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -24,17 +24,17 @@
     {
       "Path": "MANIFEST.MF",
       "Size": 235,
-      "Sha256": "E14AA731F59F596FE120CF011F2FB8DFC6480A97DE48DDFA21D502BA2A4F36B9"
+      "Sha256": "5CD3F12881F22ABBB86FDA6AF70A6A3FCD654B37B7C356F3B01B56FB5203A4B8"
     },
     {
       "Path": "README.md",
       "Size": 1460,
-      "Sha256": "8428E15B7B2EC1E2272AEDDAAE415F3E5BA0048124D927B5879904C4466BC6B3"
+      "Sha256": "7BE1B6A9260E7BE6B9E5BF5DFE79E9714D29636842979F2FEBC18DF99EE67894"
     },
     {
       "Path": "build.json",
-      "Size": 14652,
-      "Sha256": "8F27B551B262D8CBE4DD69417F00F28E6B92F2602EDA1059CA14F53BE38E0820"
+      "Size": 15053,
+      "Sha256": "0DBE05E950CC7C467F10020E12467179272162F86F5D922A18F12D26FA2095AD"
     },
     {
       "Path": "build.ps1",
@@ -42,19 +42,19 @@
       "Sha256": "8389B7B0B5515387FA5D9B3989FED7C8629DA7762817C03AD266B69DE5B2B0FD"
     },
     {
-      "Path": "runtime/42.22/media/lua/client/Build42ConsoleFixes/ModLoadOrder.lua",
+      "Path": "runtime/42.23/media/lua/client/Build42ConsoleFixes/ModLoadOrder.lua",
       "Size": 8236,
       "Sha256": "32ED0C5B57F540740C8C2F2644A13BF14FBA8C446C06C7DDF8B38DF18D0CCB92"
     },
     {
-      "Path": "runtime/42.22/media/lua/server/Build42ConsoleFixes/VehicleBattery.lua",
+      "Path": "runtime/42.23/media/lua/server/Build42ConsoleFixes/VehicleBattery.lua",
       "Size": 3599,
       "Sha256": "B159FAAB86A1F1997BA98A70DB595C0776E6FCAD13CBDC0B8BB9F18BC52D64D7"
     },
     {
-      "Path": "runtime/42.22/mod.info",
+      "Path": "runtime/42.23/mod.info",
       "Size": 600,
-      "Sha256": "547CCB73791552569B5D72D6361503A49929081EFE302F24083C84DF55A2A3E9"
+      "Sha256": "7934E905450386842267613A40DA52353CB8CB71073195A8E181DF23C055E65D"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/ActiveModSelection.java",
@@ -307,6 +307,11 @@
       "Sha256": "656F4432F11904C102E0ED01EFF410061509D8AC63EE85C352BDD196C8CAE47F"
     },
     {
+      "Path": "src/antikristianos/build42consolefixes/PatchTileDepthMediaPath.java",
+      "Size": 526,
+      "Sha256": "4F36FAA9B3FA91885CF96495C7751B44D5FD3A957B7B3EB3BA4894A2A1A789AB"
+    },
+    {
       "Path": "src/antikristianos/build42consolefixes/PatchUpdateHandEquips.java",
       "Size": 515,
       "Sha256": "89E84D25ECA3FF98A6C34D82315AD03254D7DA2C047F4C6B9B0F080F211612EA"
@@ -340,6 +345,11 @@
       "Path": "src/antikristianos/build42consolefixes/SeatedOverheadPosition.java",
       "Size": 1710,
       "Sha256": "FB0A97BFF217F85EADE9E9A0994B693B7A817B8D9FB5DCE17D4CA5093523BFCD"
+    },
+    {
+      "Path": "src/antikristianos/build42consolefixes/TileDepthMediaPath.java",
+      "Size": 1165,
+      "Sha256": "3D0200B103E660E97F40A601627105472BEFF4533B7027FB167388E606FD34D0"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/VehicleStartAuthorization.java",
