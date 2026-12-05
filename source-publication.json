@@ -3,16 +3,16 @@
   "Project": "Build42ConsoleFixes",
   "Repository": "antikristianos/Build42ConsoleFixes",
   "Branch": "wip",
-  "Tag": "wip-1.129",
-  "ModVersion": "1.17.2",
-  "CollectionVersion": "1.129",
+  "Tag": "wip-1.130",
+  "ModVersion": "1.17.3",
+  "CollectionVersion": "1.130",
   "WorkshopId": 3802764936,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802764936",
-  "UploadManifestSha256": "1C4E21CE61D73CCD7065648BB2E55CB574FB44E0D8F0706C3E491F7FF9325582",
+  "UploadManifestSha256": "EEE75A5F78DB566FA81C516111D7D9631DCD325BC8B1F4B7AC51C0FC7365911E",
   "Artifact": {
     "Path": "mods/Build42ConsoleFixes_WIP/42.23/media/java/Build42ConsoleFixes.jar",
     "Size": 84028,
-    "Sha256": "BFCEA7E0FD94AFEA6868D88A3724DC3E038776CA4B5B51E2E028C918ACE47AFF"
+    "Sha256": "3826A8AF29878CD491238A0F7713089F80D3A1AB3891C640CDD8FD2A073B3F0A"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -24,17 +24,17 @@
     {
       "Path": "MANIFEST.MF",
       "Size": 235,
-      "Sha256": "5CD3F12881F22ABBB86FDA6AF70A6A3FCD654B37B7C356F3B01B56FB5203A4B8"
+      "Sha256": "3E963A9B351B1C0369DDD9D99953D760238565DA5F1A6AAB18586204E1302644"
     },
     {
       "Path": "README.md",
       "Size": 1460,
-      "Sha256": "7BE1B6A9260E7BE6B9E5BF5DFE79E9714D29636842979F2FEBC18DF99EE67894"
+      "Sha256": "59927F71E2C0B2B2B889D27CD37864F74801E60DCBD961265B0B7C8531EC41EB"
     },
     {
       "Path": "build.json",
       "Size": 15053,
-      "Sha256": "0DBE05E950CC7C467F10020E12467179272162F86F5D922A18F12D26FA2095AD"
+      "Sha256": "97965E77946054B3AEBE09019C9838EF2627141A7C350969F109990C44B65331"
     },
     {
       "Path": "build.ps1",
@@ -43,8 +43,8 @@
     },
     {
       "Path": "runtime/42.23/media/lua/client/Build42ConsoleFixes/ModLoadOrder.lua",
-      "Size": 8236,
-      "Sha256": "32ED0C5B57F540740C8C2F2644A13BF14FBA8C446C06C7DDF8B38DF18D0CCB92"
+      "Size": 9331,
+      "Sha256": "0A9308E9E78A55A965EC93E0E982913DD4D039A98B300A43F518A66E4DF552E8"
     },
     {
       "Path": "runtime/42.23/media/lua/server/Build42ConsoleFixes/VehicleBattery.lua",
@@ -54,7 +54,7 @@
     {
       "Path": "runtime/42.23/mod.info",
       "Size": 600,
-      "Sha256": "7934E905450386842267613A40DA52353CB8CB71073195A8E181DF23C055E65D"
+      "Sha256": "F6CB397A321D798062056709CE5B5AD9A689BF37D830F81C0560B3E6FF054225"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/ActiveModSelection.java",

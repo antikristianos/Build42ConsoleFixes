@@ -6,6 +6,31 @@ if not modLoadOrderPanel or type(modLoadOrderPanel.autoSort) ~= "function" then
 end
 local originalAutoSort = modLoadOrderPanel.autoSort
 
+if type(modLoadOrderPanel.instantiate) == "function" and not modLoadOrderPanel.build42ConsoleFixesInstantiate then
+    local function instantiate(self)
+        ISPanelJoypad.instantiate(self)
+        self.modList:clear()
+        self.defaultOrder = {}
+        local model = self.model
+        local selection = model:getActiveMods()
+        local ids = selection:getMods()
+        for index = 0, ids:size() - 1 do
+            local id = ids:get(index)
+            local data = model.mods[id]
+            if data ~= nil and data.modInfo ~= nil and model:isModActive(id) then
+                local item = {name=data.name, icon=data.icon, modId=id, modInfo=data.modInfo}
+                local row = self.modList:addItem("", item)
+                row.color = {r=0.9, g=0.9, b=0.9}
+                row.tooltip = self:getTooltip(item.modInfo)
+                self.defaultOrder[#self.defaultOrder + 1] = id
+            end
+        end
+        self.modList:updateModsColor()
+    end
+    modLoadOrderPanel.instantiate = instantiate
+    modLoadOrderPanel.build42ConsoleFixesInstantiate = instantiate
+end
+
 local function isForeignSorterActive()
     local mods = getActivatedMods ~= nil and getActivatedMods() or nil
     return mods ~= nil and mods:contains("ModLoadOrderSorter_b42")

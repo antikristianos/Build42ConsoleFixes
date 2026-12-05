@@ -367,8 +367,8 @@
   "Dependencies": [
     {
       "Path": "projectzomboid.jar",
-      "Size": 68768809,
-      "Sha256": "08BCBEFE2C0E1B6EF7993571593D8A8C389A0F9DB0765F9D1E3A61DF9BF49EE9"
+      "Size": 68772781,
+      "Sha256": "99E9D7C5F055CA66DE6BDF8D415734B2DFA9B436FD17762DFD02763F3B5B98FC"
     },
     {
       "Path": "ZombieBuddy.jar",

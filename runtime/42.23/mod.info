@@ -7,6 +7,6 @@ require=\ZombieBuddy
 javaJarFile=media/java/Build42ConsoleFixes.jar
 javaPkgName=antikristianos.build42consolefixes
 ZBVersionMin=2.3.2
-modversion=1.17.2
+modversion=1.17.3
 versionMin=42.23.0
 incompatible=Build42ConsoleFixes
