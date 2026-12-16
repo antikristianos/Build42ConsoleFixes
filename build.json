@@ -149,6 +149,11 @@
       "Sha256": "53C79C225DC48D5FA4FCFA5FB930B917AC40DAD0E854603EAE9B24D1DAA1B124"
     },
     {
+      "Path": "antikristianos/build42consolefixes/PatchBarrelTabletopHeight.class",
+      "Size": 1869,
+      "Sha256": "17C3CB595092713742604C59641961F82754EBDE3E4F926D23047727AF88AA6C"
+    },
+    {
       "Path": "antikristianos/build42consolefixes/PatchBatteryChargerUpdate.class",
       "Size": 1702,
       "Sha256": "4D55710A7BD8241C2D1A2410D4CD0F5B21B9B2613980C1BEF20A1E0E104CF5C3"
@@ -367,8 +372,8 @@
   "Dependencies": [
     {
       "Path": "projectzomboid.jar",
-      "Size": 68772781,
-      "Sha256": "99E9D7C5F055CA66DE6BDF8D415734B2DFA9B436FD17762DFD02763F3B5B98FC"
+      "Size": 68781008,
+      "Sha256": "88987DF1947615122EF2E565F16EA61AD8C090E32107EFED7511416CA45E436F"
     },
     {
       "Path": "ZombieBuddy.jar",

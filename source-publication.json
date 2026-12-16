@@ -3,16 +3,16 @@
   "Project": "Build42ConsoleFixes",
   "Repository": "antikristianos/Build42ConsoleFixes",
   "Branch": "wip",
-  "Tag": "wip-1.130",
-  "ModVersion": "1.17.3",
-  "CollectionVersion": "1.130",
+  "Tag": "wip-1.134",
+  "ModVersion": "1.18.1",
+  "CollectionVersion": "1.134",
   "WorkshopId": 3802764936,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802764936",
-  "UploadManifestSha256": "EEE75A5F78DB566FA81C516111D7D9631DCD325BC8B1F4B7AC51C0FC7365911E",
+  "UploadManifestSha256": "9C7C03BEF8AD3AFFDBF0AFA1D3F3B1A7E565B661B87E91720E8F68D57AB1BA9F",
   "Artifact": {
     "Path": "mods/Build42ConsoleFixes_WIP/42.23/media/java/Build42ConsoleFixes.jar",
-    "Size": 84028,
-    "Sha256": "3826A8AF29878CD491238A0F7713089F80D3A1AB3891C640CDD8FD2A073B3F0A"
+    "Size": 85325,
+    "Sha256": "50913EE8D0DCA274834D99482FC46EBEC2A3F3533DC7CDA8B8FB7E1CE6FC6C47"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -24,17 +24,17 @@
     {
       "Path": "MANIFEST.MF",
       "Size": 235,
-      "Sha256": "3E963A9B351B1C0369DDD9D99953D760238565DA5F1A6AAB18586204E1302644"
+      "Sha256": "892CF733443EE676BF4C89AFE32B4FD95A1EF0808F4D2276ABB1BA647CABE255"
     },
     {
       "Path": "README.md",
       "Size": 1460,
-      "Sha256": "59927F71E2C0B2B2B889D27CD37864F74801E60DCBD961265B0B7C8531EC41EB"
+      "Sha256": "F0091E5AB632A1750D35B00BF05EEA9CE6178531EBA32BBF95251AEB691ACADB"
     },
     {
       "Path": "build.json",
-      "Size": 15053,
-      "Sha256": "97965E77946054B3AEBE09019C9838EF2627141A7C350969F109990C44B65331"
+      "Size": 15258,
+      "Sha256": "B9D8AE9055045D5A530B6645FB2F3CD0D47572930B5C52BDB1AA0E1A5721183E"
     },
     {
       "Path": "build.ps1",
@@ -54,7 +54,7 @@
     {
       "Path": "runtime/42.23/mod.info",
       "Size": 600,
-      "Sha256": "F6CB397A321D798062056709CE5B5AD9A689BF37D830F81C0560B3E6FF054225"
+      "Sha256": "F380E28F4F006D68F715FD1C9EB4D4D2DBEC1359097DB8E9FD165CC0F340FF4F"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/ActiveModSelection.java",
@@ -145,6 +145,11 @@
       "Path": "src/antikristianos/build42consolefixes/PatchAdvancedAnimatorSearchFolders.java",
       "Size": 1230,
       "Sha256": "47A6FAFF441275791EF039DB7F361F0CFB4993C8290A36AFD7D1829E4B02F134"
+    },
+    {
+      "Path": "src/antikristianos/build42consolefixes/PatchBarrelTabletopHeight.java",
+      "Size": 1844,
+      "Sha256": "15F6504C4F37404B7C88D58E88580E218320280867C00FFD9F9C7318CDCA8E56"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchBatteryChargerUpdate.java",
