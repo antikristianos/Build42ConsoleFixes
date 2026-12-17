@@ -14,6 +14,6 @@ public final class PatchSeatedHandProp {
         // Gate arity here and avoid indexed casts on the other native overloads.
         return arguments.length == 3 && arguments[0] instanceof ModelSlot slot
                 && arguments[2] instanceof String bone
-                && SeatedEquipmentModels.handProp(slot.character, bone);
+                && SeatedEquipmentModels.handProp(slot, bone);
     }
 }
