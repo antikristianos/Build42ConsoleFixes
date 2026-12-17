@@ -300,13 +300,18 @@
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchSeatedHandModel.class",
-      "Size": 1379,
-      "Sha256": "BCB9A480F92E0D150AB9BEF6F9E05E77DC187EE76F3D1B526A724546685BA23C"
+      "Size": 2325,
+      "Sha256": "D4AC273A41701B6A701D6D0993D386D0E8C9C9D9E05422ACF47B90A5EAAF1526"
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchSeatedHandProp.class",
-      "Size": 1318,
-      "Sha256": "8548DCA2D56E3B044CB716CC99A49FDFF41B7EE9591F5B1216B214E14746DCFC"
+      "Size": 1267,
+      "Sha256": "C709F6EA8BB6064EE4858819C5711A9CF88CBC12476C522C684360A306B65C27"
+    },
+    {
+      "Path": "antikristianos/build42consolefixes/PatchSeatedHandVisibilityUpdate.class",
+      "Size": 1121,
+      "Sha256": "A534D7A95A7769039158F7E4672F17EC6BF6FDB33B9E89F134C4A588F7AF8CE8"
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchServerHeadlessIconWarning.class",
@@ -349,9 +354,14 @@
       "Sha256": "56BFBFE10A43B8D1A71AC1EF048A10D20D5F7E44507664D7E607EFE968EC437A"
     },
     {
+      "Path": "antikristianos/build42consolefixes/SeatedEquipmentModels$DriverHands.class",
+      "Size": 1382,
+      "Sha256": "A87382BF18A0C153653E29156E342227AD2CF0CD627D80CD87218AE787F739E5"
+    },
+    {
       "Path": "antikristianos/build42consolefixes/SeatedEquipmentModels.class",
-      "Size": 2242,
-      "Sha256": "2E9B30DDD09925F6156AD981C1D18DC80A41B4985F071E742953669C3A519B72"
+      "Size": 4812,
+      "Sha256": "DE02EBD15A0E489C10B3CC7C7D145BA2C9B309C03211C630D42769ED654DF9A3"
     },
     {
       "Path": "antikristianos/build42consolefixes/SeatedOverheadPosition.class",

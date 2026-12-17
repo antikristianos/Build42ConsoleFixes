@@ -3,16 +3,16 @@
   "Project": "Build42ConsoleFixes",
   "Repository": "antikristianos/Build42ConsoleFixes",
   "Branch": "main",
-  "Tag": "v1.19",
-  "ModVersion": "1.19",
+  "Tag": "v1.20",
+  "ModVersion": "1.20",
   "CollectionVersion": null,
   "WorkshopId": 3778165486,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778165486",
-  "UploadManifestSha256": "325F0A410BA47EFD8DA85AD4D1B24171461A2D90EDF9B6B14E8619F026D3DAD9",
+  "UploadManifestSha256": "53644C6F95891CDB58B705BE540033C5BC4DF56C66DBD9772206FA9B2DE65AB6",
   "Artifact": {
     "Path": "mods/Build42ConsoleFixes/42.23/media/java/Build42ConsoleFixes.jar",
-    "Size": 85323,
-    "Sha256": "4282117ED2E9BC4D3224927DB09B499C7B1A0B941924EE7F9B497AD772BA3720"
+    "Size": 88262,
+    "Sha256": "1CFFC1249131471DAFC85F6E2A88BE78541D3EE559C2A436A1F52BDAF65BCC19"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -24,22 +24,22 @@
     {
       "Path": "MANIFEST.MF",
       "Size": 233,
-      "Sha256": "988A224B09AF7DE4B99780996FE9F2629336AE0F107816CE1736068B796E8DC1"
+      "Sha256": "5A6AD42006F1BBA94E6AD39318D410AC61BB8DCDEAD68B3548C14F633998E0DC"
     },
     {
       "Path": "README.md",
       "Size": 1454,
-      "Sha256": "1DA617C4203AF562262DDFD5624604651CFC0A11B280B9E9092F16CF01C5F493"
+      "Sha256": "510CC2C4C4909305EA13863BD827534C39836B23CC0A428ADD44ABE61C8225A7"
     },
     {
       "Path": "build.json",
-      "Size": 15258,
-      "Sha256": "B9D8AE9055045D5A530B6645FB2F3CD0D47572930B5C52BDB1AA0E1A5721183E"
+      "Size": 15682,
+      "Sha256": "0ADA37F68B16CA7235DC0194ABC405D686E088CED7CD12EA31D2B0D711CBDB70"
     },
     {
       "Path": "build.ps1",
-      "Size": 2600,
-      "Sha256": "8389B7B0B5515387FA5D9B3989FED7C8629DA7762817C03AD266B69DE5B2B0FD"
+      "Size": 3103,
+      "Sha256": "16140C65089C32D82CE1CD8111BD33EC4CFA5D0D93BDDA5192D36C4A7D624EDF"
     },
     {
       "Path": "runtime/42.23/media/lua/client/Build42ConsoleFixes/ModLoadOrder.lua",
@@ -54,7 +54,7 @@
     {
       "Path": "runtime/42.23/mod.info",
       "Size": 620,
-      "Sha256": "2324F68C9C6CB683C6D4DB73E06C1F13F64EB5B659E7EA2C93A7A72DE7E56230"
+      "Sha256": "36753600C977262CE679ACBABA2E3A3477F8E6C950478EE202CE747DDBA0FF46"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/ActiveModSelection.java",
@@ -298,13 +298,18 @@
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchSeatedHandModel.java",
-      "Size": 904,
-      "Sha256": "E58B6185C082EFCCC429845A709346A006DB62532F9EDB20285DA03A818E1A5C"
+      "Size": 1674,
+      "Sha256": "76F3F2A187D4B59A5B1E7332C56403E20339229576DA083070ED00F3C4AA956F"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchSeatedHandProp.java",
-      "Size": 845,
-      "Sha256": "A0A1D7528CE57AEEBCA10667CD070B0C1DEB90753F87232AD18B04FD923922B4"
+      "Size": 835,
+      "Sha256": "D8D255BE887979136C157B8DC8B0CC5501F3CEC99ED13F612F5B449DDD33EDAA"
+    },
+    {
+      "Path": "src/antikristianos/build42consolefixes/PatchSeatedHandVisibilityUpdate.java",
+      "Size": 626,
+      "Sha256": "C6BD3F8A725012E1CAF89380D262DA2147D40F5569074EB1E7A2D28E0F1278E5"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchServerHeadlessIconWarning.java",
@@ -343,8 +348,8 @@
     },
     {
       "Path": "src/antikristianos/build42consolefixes/SeatedEquipmentModels.java",
-      "Size": 1806,
-      "Sha256": "786520CBA87F07121CBD2D99FBEE49A99F00FB6FA38F80FECF7A0CAA0740BE25"
+      "Size": 4042,
+      "Sha256": "C22B2D62465EB3C5093FC7F13DCC97AE0017F675364B621B50860606B9C2CA4C"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/SeatedOverheadPosition.java",
