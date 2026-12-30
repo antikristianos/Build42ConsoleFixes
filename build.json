@@ -9,6 +9,11 @@
       "Sha256": "1E548657DADBB4B3DCD9CAA115316FF146E48EC4E4F6B7DB5174F31A392C1807"
     },
     {
+      "Path": "antikristianos/build42consolefixes/BagTransferWeight.class",
+      "Size": 5892,
+      "Sha256": "222C9D4291658D787FC8C6AB26B2DF9C8039A4D776215228A5DB4ABCB094D187"
+    },
+    {
       "Path": "antikristianos/build42consolefixes/BatteryChargerRemainder$Progress.class",
       "Size": 586,
       "Sha256": "838A52234E9FAD16E983293A6180A7AC175E6B4F02BFDB7CE9592914369457D0"
@@ -17,6 +22,11 @@
       "Path": "antikristianos/build42consolefixes/BatteryChargerRemainder.class",
       "Size": 2978,
       "Sha256": "3B244DFF26AF862D43E480B3FCBE84FBD337D4DA1FDF45E796A1F7BB8AE09877"
+    },
+    {
+      "Path": "antikristianos/build42consolefixes/ContextRecipeInputs.class",
+      "Size": 4716,
+      "Sha256": "D55CF38F74E0C7E41809A5958B92E84C042FBF45F0AB4FBD8310BE15F8C5C378"
     },
     {
       "Path": "antikristianos/build42consolefixes/CoopServerJvmArguments.class",
@@ -149,6 +159,16 @@
       "Sha256": "53C79C225DC48D5FA4FCFA5FB930B917AC40DAD0E854603EAE9B24D1DAA1B124"
     },
     {
+      "Path": "antikristianos/build42consolefixes/PatchBagCapacityWeight.class",
+      "Size": 1727,
+      "Sha256": "536B8F08178158D76D5423BBE01DD88B935324FC3B91305BECA3F1585F4126A5"
+    },
+    {
+      "Path": "antikristianos/build42consolefixes/PatchBagTransferInit.class",
+      "Size": 728,
+      "Sha256": "471F909E7F79359E0146B405AE271BCB92C59C36AB7EF4266849A79DC570A20F"
+    },
+    {
       "Path": "antikristianos/build42consolefixes/PatchBarrelTabletopHeight.class",
       "Size": 1869,
       "Sha256": "17C3CB595092713742604C59641961F82754EBDE3E4F926D23047727AF88AA6C"
@@ -157,6 +177,11 @@
       "Path": "antikristianos/build42consolefixes/PatchBatteryChargerUpdate.class",
       "Size": 1702,
       "Sha256": "4D55710A7BD8241C2D1A2410D4CD0F5B21B9B2613980C1BEF20A1E0E104CF5C3"
+    },
+    {
+      "Path": "antikristianos/build42consolefixes/PatchContextRecipeInputs.class",
+      "Size": 1239,
+      "Sha256": "737B1B1D34D900805A80089C28046C79C26347BD3C9D4126C038CB1E52C0C55C"
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchCoopMasterGarbageCollector.class",
