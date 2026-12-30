@@ -3,16 +3,16 @@
   "Project": "Build42ConsoleFixes",
   "Repository": "antikristianos/Build42ConsoleFixes",
   "Branch": "main",
-  "Tag": "v1.20",
-  "ModVersion": "1.20",
+  "Tag": "v1.21",
+  "ModVersion": "1.21",
   "CollectionVersion": null,
   "WorkshopId": 3778165486,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778165486",
-  "UploadManifestSha256": "53644C6F95891CDB58B705BE540033C5BC4DF56C66DBD9772206FA9B2DE65AB6",
+  "UploadManifestSha256": "5ED04167401B9FFD6EF4F97210DEFECA9A90EE8326F61FD725B952C8552F8D4B",
   "Artifact": {
     "Path": "mods/Build42ConsoleFixes/42.23/media/java/Build42ConsoleFixes.jar",
-    "Size": 88262,
-    "Sha256": "1CFFC1249131471DAFC85F6E2A88BE78541D3EE559C2A436A1F52BDAF65BCC19"
+    "Size": 96202,
+    "Sha256": "380218D0F3D93B9C232824C67FFC0DA3FA4F44A7DCC4FB5F57D40E60CDA28E0C"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -24,22 +24,27 @@
     {
       "Path": "MANIFEST.MF",
       "Size": 233,
-      "Sha256": "5A6AD42006F1BBA94E6AD39318D410AC61BB8DCDEAD68B3548C14F633998E0DC"
+      "Sha256": "9B74DD3147971FC91B82122DDD997114EE2AB5701239E38694E00C892E336D68"
     },
     {
       "Path": "README.md",
       "Size": 1454,
-      "Sha256": "510CC2C4C4909305EA13863BD827534C39836B23CC0A428ADD44ABE61C8225A7"
+      "Sha256": "820549AD4B0584502C64BF1CD546B712CBBE445BC99F08E4F3DDDC2FB97CDE28"
     },
     {
       "Path": "build.json",
-      "Size": 15682,
-      "Sha256": "0ADA37F68B16CA7235DC0194ABC405D686E088CED7CD12EA31D2B0D711CBDB70"
+      "Size": 16683,
+      "Sha256": "7DE260EE88C9FBE4FC03E94E5D31B0A64EDE83C5E22DB07E7E5237F2C957DE64"
     },
     {
       "Path": "build.ps1",
       "Size": 3103,
       "Sha256": "16140C65089C32D82CE1CD8111BD33EC4CFA5D0D93BDDA5192D36C4A7D624EDF"
+    },
+    {
+      "Path": "runtime/42.23/media/lua/client/Build42ConsoleFixes/BagTransfer.lua",
+      "Size": 3599,
+      "Sha256": "654B4463633A8579B79749536F46B6D05DCD06BBC445F85787E298885752E6A4"
     },
     {
       "Path": "runtime/42.23/media/lua/client/Build42ConsoleFixes/ModLoadOrder.lua",
@@ -54,7 +59,7 @@
     {
       "Path": "runtime/42.23/mod.info",
       "Size": 620,
-      "Sha256": "36753600C977262CE679ACBABA2E3A3477F8E6C950478EE202CE747DDBA0FF46"
+      "Sha256": "25A3C64E49E8A362549103D85A1ED6F7EDED6F76913B6C81871590A7E86BD7B1"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/ActiveModSelection.java",
@@ -62,9 +67,19 @@
       "Sha256": "420D3A7B7FCB3735E6D692D360823B4239406D1BCA4E51D0CE9128D6B2D08C6E"
     },
     {
+      "Path": "src/antikristianos/build42consolefixes/BagTransferWeight.java",
+      "Size": 6113,
+      "Sha256": "FB664BB857EECBC46DA60BAAC367DE70AB55DDA9A5CBA15011A7A702DB092B90"
+    },
+    {
       "Path": "src/antikristianos/build42consolefixes/BatteryChargerRemainder.java",
       "Size": 3008,
       "Sha256": "2CD08192791076432EEC664EA861C6990D8A57D8377E273D401034635E3DD544"
+    },
+    {
+      "Path": "src/antikristianos/build42consolefixes/ContextRecipeInputs.java",
+      "Size": 3460,
+      "Sha256": "3E4C5C0337F52140F633E3BEF7F71E147BD95E66399A7E157FC449B2DBE87EEB"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/CoopServerJvmArguments.java",
@@ -147,6 +162,16 @@
       "Sha256": "47A6FAFF441275791EF039DB7F361F0CFB4993C8290A36AFD7D1829E4B02F134"
     },
     {
+      "Path": "src/antikristianos/build42consolefixes/PatchBagCapacityWeight.java",
+      "Size": 830,
+      "Sha256": "BA575571BE144A69ABF9F024A3917D8E5BAC0B9CC3756E9E58A357ADCC35E827"
+    },
+    {
+      "Path": "src/antikristianos/build42consolefixes/PatchBagTransferInit.java",
+      "Size": 350,
+      "Sha256": "0BCCDB172C8534D40F4BF392575AD3D1E5033A6FDD8FCF167F632EC5E087F630"
+    },
+    {
       "Path": "src/antikristianos/build42consolefixes/PatchBarrelTabletopHeight.java",
       "Size": 1844,
       "Sha256": "15F6504C4F37404B7C88D58E88580E218320280867C00FFD9F9C7318CDCA8E56"
@@ -155,6 +180,11 @@
       "Path": "src/antikristianos/build42consolefixes/PatchBatteryChargerUpdate.java",
       "Size": 1130,
       "Sha256": "8A6B5D70AF384198A1D72E9297F499ACFECA1B365E86CA6E8A430FC24E10B63E"
+    },
+    {
+      "Path": "src/antikristianos/build42consolefixes/PatchContextRecipeInputs.java",
+      "Size": 747,
+      "Sha256": "83D8911931CB47810BFDDB499027DD21730051CBAFE14FC67770A5BB052321D3"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchCoopMasterGarbageCollector.java",
