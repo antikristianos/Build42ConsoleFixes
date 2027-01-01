@@ -429,6 +429,11 @@
       "Sha256": "3CB347E1B469BEF5F5806C17FE11A4FDDF9AA64F7B150C58432BE1DB5224ABA3"
     },
     {
+      "Path": "antikristianos/build42consolefixes/PatchWorldItemRemoval.class",
+      "Size": 1181,
+      "Sha256": "3731902632286A6214AA817A72765E01B1D8E1212751467EEDB2BE872DC741C1"
+    },
+    {
       "Path": "antikristianos/build42consolefixes/ScriptRegisterState$Access.class",
       "Size": 1197,
       "Sha256": "AA587ED5AC863A27F970C6DE76515B8F4D02DC5D60DF863BCA148E65C05B4054"
