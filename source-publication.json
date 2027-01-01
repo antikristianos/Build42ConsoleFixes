@@ -3,16 +3,16 @@
   "Project": "Build42ConsoleFixes",
   "Repository": "antikristianos/Build42ConsoleFixes",
   "Branch": "wip",
-  "Tag": "wip-1.147",
-  "ModVersion": "1.21.1",
-  "CollectionVersion": "1.147",
+  "Tag": "wip-1.148",
+  "ModVersion": "1.22.1",
+  "CollectionVersion": "1.148",
   "WorkshopId": 3802764936,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802764936",
-  "UploadManifestSha256": "35E35FACE18EDB0B1F8C7CB3FEC0D7A7C7A51BF47BDD0B1D684C85800818F047",
+  "UploadManifestSha256": "F9B7329239B911E63838E2842D974D259A4E64B148A05394B1C4B025F9EA9751",
   "Artifact": {
     "Path": "mods/Build42ConsoleFixes_WIP/42.23/media/java/Build42ConsoleFixes.jar",
-    "Size": 144300,
-    "Sha256": "7084779471EC2DC80AEF70BD0119835B788DCC35F4BB4CCE68509D3821742375"
+    "Size": 144986,
+    "Sha256": "1598A7DC6EDE5B15AE232BC938B34CCCAD5A0946C616241C9FFC7EAF058B04AD"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -24,17 +24,17 @@
     {
       "Path": "MANIFEST.MF",
       "Size": 266,
-      "Sha256": "7AE040B87C286789AD3585FB33DFE6A0682016FB608ABF21BEB4ADA9947C84B0"
+      "Sha256": "6F2CA2DE2E1A40927C50A2AF6DF5B30A45FB425AC71B2101EA24A4EA44F4152C"
     },
     {
       "Path": "README.md",
       "Size": 1283,
-      "Sha256": "B3F98E1BEEF72BDCCCDAF6A95EAB77F89D3C5FA6D44172E4CED52FA7D5074669"
+      "Sha256": "A099449C7612C71C6C98EA13E4AD232DE76BED04302DEC365844BE43117B4531"
     },
     {
       "Path": "build.json",
       "Size": 19473,
-      "Sha256": "6A56DE19D4D15A0D09DF8A8A68956052F09148502240CFB7F20AA5293B2DA15E"
+      "Sha256": "A05DF4ACEF99FA8199678D33BA4C5EBEF702476D34D2601CA46551FDBBF86F4B"
     },
     {
       "Path": "build.ps1",
@@ -59,7 +59,7 @@
     {
       "Path": "runtime/42.23/mod.info",
       "Size": 600,
-      "Sha256": "524521A1E2F779C031E5D02E0AA28744245A8AF27E680F54AABB45BED9C1CEF3"
+      "Sha256": "48C790A72611D09B44D8A494C946E64958977EFFAE26D0ACBA7C71B6BA9FC568"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/ActiveModSelection.java",
@@ -133,8 +133,8 @@
     },
     {
       "Path": "src/antikristianos/build42consolefixes/HandcraftMethods.java",
-      "Size": 23271,
-      "Sha256": "095804DC036ED4F3FB445D74B8E14C1146A61D89C584085391CD9151475C9D48"
+      "Size": 23725,
+      "Sha256": "75C99CACB015C443CE8BBBB373A658FA0C5AC3B681C8DD81ABEF5E6AE3B77E3F"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/HandcraftStacks.java",
@@ -243,8 +243,8 @@
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchHandcraftBatch.java",
-      "Size": 44127,
-      "Sha256": "0F23551F8F0C48B6720756E9F3554D24AA9AFF80FC94039237B2710D41576223"
+      "Size": 44472,
+      "Sha256": "AAAAC7C0DF1175FBC06677A78AAAD8C06DB0AC6D79A1B163A717514A4D7023D6"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchHandcraftBenchLoad.java",
@@ -258,8 +258,8 @@
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchHandcraftPose.java",
-      "Size": 4017,
-      "Sha256": "D223D11ABB78F7E2BECC62C01BC4A6F1E8B6F83A3FFD350C11060AFBF04C546F"
+      "Size": 4984,
+      "Sha256": "9FE0B2FD56570B7D9CED56C79BD324AC8003980EBE45F72D77D42E7F4799B3B7"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/PatchHandcraftReplace.java",
@@ -428,8 +428,8 @@
     },
     {
       "Path": "src/antikristianos/build42consolefixes/SeriesLogic.java",
-      "Size": 11004,
-      "Sha256": "C85DC5DC3C0980F58E4A0A147919417A7E631EA4D02849C7D9041C5CDC571D02"
+      "Size": 11583,
+      "Sha256": "CF1014F9ABEDDEDD452AD0260A5B377C04908EFCDBA3CFE2FE4D2F8DB1348B5A"
     },
     {
       "Path": "src/antikristianos/build42consolefixes/TileDepthMediaPath.java",

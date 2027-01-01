@@ -116,22 +116,22 @@
     {
       "Path": "antikristianos/build42consolefixes/HandcraftMethods$Choice.class",
       "Size": 1503,
-      "Sha256": "104C1A0BEC80F660A34290CEDD1EBBEF0953C765C4F017903C91BF93D96973DC"
+      "Sha256": "0C9EEB4642A6B9DE3AB8ED82591C54D5979E9E5ADBDA98BE40C7F382D04CDEC2"
     },
     {
       "Path": "antikristianos/build42consolefixes/HandcraftMethods$Order.class",
       "Size": 6403,
-      "Sha256": "58B08529C03DA28B4F0710BCDCD6DF7F748FB3590A4E7EAAAE116308760C4223"
+      "Sha256": "3DFA680BEF19AD0CCBFCB9E92DA1751026F81C2641A2EACD48B27D68E180977B"
     },
     {
       "Path": "antikristianos/build42consolefixes/HandcraftMethods$Slot.class",
       "Size": 2126,
-      "Sha256": "AC4B1023112FF47D5CEB7ED53A7A3FA9956299408C67016619AAD107216A7776"
+      "Sha256": "58FBA7774FC61A0DCB657FABDF30763034295952B3457C52B71599154BF7653D"
     },
     {
       "Path": "antikristianos/build42consolefixes/HandcraftMethods.class",
-      "Size": 21132,
-      "Sha256": "2264B4334CD0762E860363D0AD25DB3FE005AD49C8CFDB7E135C091B96E4ECE4"
+      "Size": 21313,
+      "Sha256": "5E8BFE16CEB4017C53A4FCCDBEA68AF824DCB79BBAE8C30115D26C76D7883437"
     },
     {
       "Path": "antikristianos/build42consolefixes/HandcraftStacks.class",
@@ -265,8 +265,8 @@
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchHandcraftBatch.class",
-      "Size": 39213,
-      "Sha256": "DD323B45D09D5972AC927485D36B0005DF9EB5F1297DC4CDDCB7D79240B72D56"
+      "Size": 39510,
+      "Sha256": "999B15937CCFCF2FB8325E22559C99CE3E22B5935FBD4469387E037DE9CC19DA"
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchHandcraftBenchLoad.class",
@@ -280,8 +280,8 @@
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchHandcraftPose.class",
-      "Size": 4446,
-      "Sha256": "842226245906FF544D1601B9A592286C1CFB1242D0936AD00B4C81FA5DFB0F81"
+      "Size": 5298,
+      "Sha256": "8DD5012F0D8683CEC2BCD72B04824A4B1F67A499E6B77879F9E31FFF807ED811"
     },
     {
       "Path": "antikristianos/build42consolefixes/PatchHandcraftReplace.class",
@@ -460,8 +460,8 @@
     },
     {
       "Path": "antikristianos/build42consolefixes/SeriesLogic.class",
-      "Size": 10797,
-      "Sha256": "A1960F17A21E66130D1780D3DEBFC32F19DE173D17206E874178B74EFB28A270"
+      "Size": 11025,
+      "Sha256": "6847682A362D5841107D6814CD8FA61BEA9574E9E81729F8A5E0F97CA75A5D46"
     },
     {
       "Path": "antikristianos/build42consolefixes/TileDepthMediaPath.class",

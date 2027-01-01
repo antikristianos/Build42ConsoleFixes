@@ -72,12 +72,13 @@ final class HandcraftMethods {
                 && a.rawget("logic") instanceof SeriesLogic logic && a.rawget("manualInputs") instanceof KahluaTable inputs
                 && logic.compact(inputs)));
         tools.rawset("handoff", (JavaFunction) (f, n) -> {
-            if (n == 0 || !(f.get(0) instanceof SeriesLogic logic) || logic.held == null) return 0;
-            logic.held.loopAction = false;
+            if (n == 0 || !(f.get(0) instanceof zombie.characters.CharacterTimedActions.LuaTimedActionNew old)
+                    || old.getTable().rawget("b42cfPendingPose") != old) return 0;
+            old.loopAction = false;
             if (n == 1) return f.push(true);
             if (n == 4 && f.get(1) instanceof KahluaTable action)
-                return f.push(PatchHandcraftPose.resume(logic, action, f.get(2), f.get(3)));
-            PatchHandcraftPose.release(logic);
+                return f.push(PatchHandcraftPose.resume(old, action, f.get(2), f.get(3)));
+            PatchHandcraftPose.release(old);
             return 0;
         });
         tools.rawset("resolve", (JavaFunction) (f, n) -> f.push(n == 1 && f.get(0) instanceof KahluaTable a
@@ -271,6 +272,8 @@ final class HandcraftMethods {
     private static LuaClosure variant(LuaClosure original, String src, String name) throws IOException {
         var live = original.prototype;
         if (live.numUpvalues != 0 || live.prototypes.length != 0 || original.env != LuaManager.env) return null;
+        boolean poseOnly = name.equals("poseStart");
+        if (poseOnly) name = "start";
         String header = "function " + (name.equals("addItem") ? "ISScrollingListBox" :
                 name.equals("refreshRecipeList") ? "ISHandCraftPanel" :
                 name.equals("prerender") ? "ISWidgetHandCraftControl" : name.equals("updateValues") ? "ISWidgetInput" : "ISHandcraftAction")
@@ -307,6 +310,10 @@ final class HandcraftMethods {
                         """);
                 fn = once(fn, "self:setActionAnim(self.actionScript:getActionAnim());",
                         "if not carry then self:setActionAnim(self.actionScript:getActionAnim()) end");
+                fn = once(fn, "if self.actionScript:getAnimVarKey() then",
+                        "if not carry and self.actionScript:getAnimVarKey() then");
+                // Keep the entire Vanilla validation path for recipes with OnTest.
+                if (poseOnly) break;
                 fn = once(fn, "self.craftStarted = true", """
                         if batch and possible and tools.compact(self) then batch.short=batch.short+1 end
                         self.craftStarted = true""");
