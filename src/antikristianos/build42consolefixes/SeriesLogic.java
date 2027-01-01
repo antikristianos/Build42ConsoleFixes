@@ -19,7 +19,6 @@ import zombie.iso.IsoObject;
 /** Only constructed for the regular handcraft queue, never for a panel or server action. */
 public final class SeriesLogic extends HandcraftLogic {
     private boolean executing;
-    zombie.characters.CharacterTimedActions.LuaTimedActionNew held;
     SeriesLogic(IsoGameCharacter player, IsoObject surface) {
         super(player, null, surface);
     }
@@ -31,6 +30,17 @@ public final class SeriesLogic extends HandcraftLogic {
 
     int indexedPassesAvoided;
 
+    // Pool only ordinary action data. Variable quantities and Lua hooks can retain
+    // state across crafts. Neither restriction applies to the visual handoff.
+    private static boolean reusable(CraftRecipe recipe) {
+        if (recipe == null) return false;
+        for (var call : CraftRecipe.LuaCall.values()) if (recipe.hasLuaCall(call)) return false;
+        for (var slot : recipe.getInputs()) {
+            if (slot.isVariableAmount() || slot.hasConsumeFromItem() || slot.hasCreateToItem()) return false;
+        }
+        return true;
+    }
+
     static boolean stone(CraftRecipe recipe) {
         if (recipe == null || !"Make_Stone_Block_from_Stone".equals(recipe.getName())
                 || recipe.getInputs().size() != 3 || recipe.getOutputs().size() != 1) return false;
@@ -41,7 +51,8 @@ public final class SeriesLogic extends HandcraftLogic {
 
     boolean recycle(IsoGameCharacter player, IsoObject target, CraftRecipe recipe, boolean hasManual) {
         if (executing || initializing || getPlayer() != player || getIsoObject() != target
-                || recipe != getRecipe() || manual != hasManual || !stone(recipe)) return false;
+                || recipe != getRecipe() || manual != hasManual || !reusable(recipe)
+                || recipeData.getEatPercentage() != 0 || recipeData.getElapsedTime() != 0) return false;
         // reset() changes the craft mode to Automation. setRecipe(null) releases all
         // per-craft slot, consumption, output and mod-data caches in Handcraft mode.
         recipeData.setRecipe(null);

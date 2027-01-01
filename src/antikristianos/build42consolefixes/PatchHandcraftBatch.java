@@ -61,6 +61,7 @@ public final class PatchHandcraftBatch {
             if not old or not tools.variant then return false end
             local variant = tools.variant(old, method)
             if not variant then return false end
+            local poseStart = method == "start" and tools.variant(old, "poseStart")
             owner[field] = function(self, ...)
                 local batch = self.b42cfBatch or series(self)
                 if method == "updateValues" and self.logic and self.logic.getCraftActionTable then
@@ -77,7 +78,12 @@ public final class PatchHandcraftBatch {
                         batch.spare=nil
                         return variant(self, prepared, tools.resolve,tools,batch)
                     end
-                    if batch.handoff then tools.handoff(batch.handoff,false) end
+                    if batch.handoff then
+                        if poseStart and not self.craftBench then
+                            return poseStart(self, nil, nil, tools, batch)
+                        end
+                        tools.handoff(batch.handoff,false)
+                    end
                 end
                 return old(self, ...)
             end
@@ -131,8 +137,8 @@ public final class PatchHandcraftBatch {
                 local batch = series(self)
                 if not batch then return perform(self, ...) end
                 local previous, prior = finishing, handing
-                if tools.handoff(self.logic) then
-                    batch.handoff=self.logic
+                if self.b42cfPendingPose and tools.handoff(self.b42cfPendingPose) then
+                    batch.handoff=self.b42cfPendingPose
                     handing=batch
                 end
                 finishing = batch
