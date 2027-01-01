@@ -1,7 +1,8 @@
 Manifest-Version: 1.0
 Implementation-Title: Build 42 Console Fixes
-Implementation-Version: 1.21
+Implementation-Version: 1.22
 Build-Jdk-Spec: 17
 Premain-Class: antikristianos.build42consolefixes.CoopWorkshopAgent
+Can-Retransform-Classes: true
 Created-By: 25.0.5.1 (Oracle Corporation)
 
